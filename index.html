@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <link rel="icon" href="d8975333-4afd-4bcb-bbfd-7a0a5da7db88.png">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1b3d">
+  <meta name="description" content="منصة تعليم الحاسب الآلي وتكنولوجيا المعلومات لجميع المراحل التعليمية.">
+  <title>منصة تدريس الحاسب الآلي | تعلم بذكاء</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="responsive.css">
+</head>
+<body>
+  <div class="ambient-bg"></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home"><img src="platform-logo.webp" alt="شعار منصة تدريس الحاسب الآلي"><span>منصة <b>تدريس الحاسب الآلي</b><small>تعلم • طبّق • ابتكر</small></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#home">الرئيسية</a><a href="#stages">المراحل الدراسية</a><a href="#courses">الكورسات</a>
+        <a href="#library">المكتبة</a><a href="#exams">الاختبارات</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a>
+      </nav>
+      <div class="nav-actions"><button class="btn btn-ghost" id="loginOpen">تسجيل الدخول</button><button class="btn btn-primary" id="signupOpen">إنشاء حساب</button></div>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> بوابتك إلى عالم التكنولوجيا</span>
+        <h1>تعلم الحاسب الآلي<br><span>من الصفر إلى الاحتراف</span></h1>
+        <p>منصتك المتكاملة لتعلم التكنولوجيا والبرمجة وتكنولوجيا المعلومات لجميع المراحل التعليمية، بأسلوب بسيط وتطبيقات عملية.</p>
+        <div class="hero-actions"><a class="btn btn-primary btn-lg" href="#stages">ابدأ التعلم الآن <b>←</b></a><a class="btn btn-outline btn-lg" href="#courses">استكشف الكورسات</a></div>
+        <div class="hero-trust"><div class="avatar-stack"><span>م</span><span>ع</span><span>ت</span><span>+</span></div><div><b>رحلتك التعليمية تبدأ هنا</b><small>محتوى منظم يناسب مستواك</small></div></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-frame"><img src="hero-computer-education.webp" alt="الكمبيوتر والتعليم - مدرس يشرح في معمل حاسب" fetchpriority="high"></div>
+        <div class="float-card float-card-top"><span class="float-icon">✦</span><div><b>تعلم تفاعلي</b><small>خطوة بخطوة</small></div></div>
+        <div class="float-card float-card-bottom"><span class="float-icon blue">⌘</span><div><b>مهارات المستقبل</b><small>برمجة وتكنولوجيا</small></div></div>
+        <div class="hero-orbit"></div>
+      </div>
+    </section>
+
+    <section class="stats container" aria-label="إحصائيات المنصة">
+      <div class="stat-card"><span>▣</span><strong id="statCourses">12</strong><small>مسار تعليمي مبدئي</small></div>
+      <div class="stat-card"><span>▶</span><strong id="statLessons">36</strong><small>درس تجريبي</small></div>
+      <div class="stat-card"><span>✓</span><strong id="statExams">8</strong><small>اختبارات تدريبية</small></div>
+      <div class="stat-card"><span>♧</span><strong id="statStudents">—</strong><small>طلاب المنصة</small></div>
+    </section>
+
+    <section class="section container" id="stages">
+      <div class="section-heading"><div><span class="eyebrow">اختر مسارك</span><h2>المراحل التعليمية</h2><p>محتوى مرتب حسب مرحلتك الدراسية، من الأساسيات إلى المهارات المتقدمة.</p></div><a class="text-link" href="#courses">استكشف المحتوى <b>←</b></a></div>
+      <div class="stage-grid" id="stageGrid"></div>
+    </section>
+
+    <section class="section section-soft" id="courses"><div class="container">
+      <div class="section-heading"><div><span class="eyebrow">تعلم بالطريقة التي تناسبك</span><h2>مسارات وكورسات مختارة</h2><p>ابدأ بالأساسيات ثم انتقل إلى التطبيقات والبرمجة.</p></div></div>
+      <div class="filter-row"><div class="search-box"><span>⌕</span><input id="globalSearch" type="search" placeholder="ابحث عن كورس أو مادة أو درس..."></div><select id="courseFilter" aria-label="تصفية حسب المرحلة"><option value="">كل المراحل</option></select></div>
+      <div class="course-grid" id="courseGrid"></div>
+    </div></section>
+
+    <section class="section container" id="library">
+      <div class="section-heading"><div><span class="eyebrow">مصادرك في مكان واحد</span><h2>المكتبة التعليمية</h2><p>ملفات ومراجع وأوراق عمل تساعدك على المراجعة والتطبيق.</p></div></div>
+      <div class="library-grid" id="libraryGrid"></div>
+    </section>
+
+    <section class="section exam-band container" id="exams">
+      <div><span class="eyebrow light">اختبر معلوماتك</span><h2>هل أنت مستعد للتحدي؟</h2><p>تدرب على أسئلة متنوعة، واعرف مستواك فوراً مع نتيجة توضيحية.</p><button class="btn btn-white" id="startQuiz">ابدأ اختباراً سريعاً <b>←</b></button></div>
+      <div class="exam-art"><div class="exam-circle">?</div><div class="exam-mini">✓ &nbsp; تعلم مستمر</div><div class="exam-mini second">⌘ &nbsp; مهارات رقمية</div></div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="about-grid"><div><span class="eyebrow">من نحن</span><h2>التكنولوجيا أصبحت أسهل في التعلم</h2><p>منصة تدريس الحاسب الآلي مساحة تعليمية عربية تهدف إلى تبسيط مفاهيم الحاسب وتكنولوجيا المعلومات، وربط المعرفة بالتطبيق العملي، عبر محتوى منظم يناسب المراحل المختلفة.</p><div class="feature-list"><span>✓ شرح مبسط ومنظم</span><span>✓ تطبيقات عملية ومهارات رقمية</span><span>✓ اختبارات لمتابعة التقدم</span></div></div><div class="about-panel"><div class="about-logo"><img src="platform-logo.webp" alt="شعار المنصة"></div><h3>تعلم • طبّق • ابتكر</h3><p>خطوتك الأولى نحو مستقبل رقمي أفضل.</p></div></div>
+    </section>
+
+    <section class="section contact-section" id="contact"><div class="container contact-inner"><div><span class="eyebrow light">نحن هنا لمساعدتك</span><h2>ابدأ رحلتك التعليمية اليوم</h2><p>أنشئ حسابك التجريبي واحتفظ بتقدمك على هذا الجهاز.</p></div><button class="btn btn-white" id="contactSignup">إنشاء حساب مجاني</button></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#home"><img src="platform-logo.webp" alt=""><span>منصة <b>تدريس الحاسب الآلي</b><small>تعلم • طبّق • ابتكر</small></span></a><div class="footer-links"><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a><a href="#" id="privacyLink">سياسة الخصوصية</a><a href="#" id="termsLink">الشروط والأحكام</a><a href="upload.html">إدارة المحتوى</a></div><small>© <span id="year"></span> منصة تدريس الحاسب الآلي. جميع الحقوق محفوظة.</small></div></footer>
+
+  <div class="modal-backdrop" id="authModal" aria-hidden="true"><section class="modal auth-modal" role="dialog" aria-modal="true" aria-labelledby="authTitle"><button class="modal-close" data-close aria-label="إغلاق">×</button><div class="modal-brand"><img src="platform-logo.webp" alt=""></div><span class="eyebrow">أهلاً بك في منصتنا</span><h2 id="authTitle">تسجيل الدخول</h2><p id="authHint">تابع رحلتك التعليمية من حيث توقفت.</p><form id="authForm"><label>البريد الإلكتروني<input type="email" id="authEmail" required placeholder="name@example.com"></label><label>كلمة المرور<input type="password" id="authPassword" required minlength="6" placeholder="6 أحرف على الأقل"></label><label id="nameField" class="hidden">الاسم<input type="text" id="authName" placeholder="اسمك بالكامل"></label><label id="stageField" class="hidden">المرحلة الدراسية<select id="authStage"></select></label><button class="btn btn-primary btn-block" type="submit" id="authSubmit">دخول</button></form><div class="auth-switch" id="authSwitch">ليس لديك حساب؟ <button id="switchAuth">أنشئ حساباً</button></div><div class="demo-note">نسخة تجريبية: الحسابات محفوظة محلياً على هذا المتصفح فقط.</div></section></div>
+  <div class="modal-backdrop" id="contentModal" aria-hidden="true"><section class="modal content-modal" role="dialog" aria-modal="true"><button class="modal-close" data-close>×</button><div id="contentModalBody"></div></section></div>
+  <div class="toast-region" id="toastRegion" aria-live="polite"></div>
+  <button class="back-top" id="backTop" aria-label="العودة للأعلى">↑</button>
+  <script src="storage.js"></script><script src="courses.js"></script><script src="search.js"></script><script src="dashboard.js"></script><script src="main.js"></script>
+</body></html>
