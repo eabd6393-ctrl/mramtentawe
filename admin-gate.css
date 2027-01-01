@@ -1,0 +1,11 @@
+.admin-gate{position:fixed;inset:0;z-index:999;background:linear-gradient(135deg,#171236,#2a1a6e 55%,#0d9488);display:flex;align-items:center;justify-content:center;padding:20px}
+.admin-gate-box{background:#fff;border-radius:22px;padding:34px 28px;width:min(400px,100%);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.admin-gate-box img{width:72px;height:72px;object-fit:contain;border-radius:16px}
+.admin-gate-box h2{color:#171236;margin:12px 0 4px;font-size:20px}
+.admin-gate-box p{color:#64748b;font-size:12px;margin:0 0 16px}
+.admin-gate-box label{display:block;text-align:right;font-size:12px;font-weight:800;color:#42516a;margin-bottom:10px}
+.admin-gate-box input{width:100%;margin-top:6px;border:1px solid #dfe5ee;border-radius:11px;padding:12px;font:13px Cairo;outline:none;text-align:center}
+.admin-gate-box input:focus{border-color:#7c3aed;box-shadow:0 0 0 3px rgba(124,58,237,.15)}
+.admin-gate-box button{width:100%;border:0;border-radius:11px;padding:13px;background:linear-gradient(115deg,#7c3aed,#0d9488);color:#fff;font:800 13px Cairo;cursor:pointer}
+.admin-gate-box a{display:inline-block;margin-top:14px;color:#0d9488;text-decoration:none;font-size:11px;font-weight:700}
+.admin-gate-error{min-height:20px;color:#dc2626;font-size:11px;font-weight:700;margin-bottom:4px}

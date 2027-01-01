@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <link rel="icon" href="d8975333-4afd-4bcb-bbfd-7a0a5da7db88.png">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المستخدمون | منصة تدريس الحاسب الآلي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="upload.css">
+  <link rel="stylesheet" href="admin-gate.css">
+  <link rel="stylesheet" href="users.css">
+</head>
+<body>
+  <div class="admin-shell">
+    <aside class="sidebar">
+      <a href="index.html" class="admin-brand"><img src="platform-logo.webp" alt=""><span>إدارة المنصة<small>Computer Education</small></span></a>
+      <div class="side-label">القائمة الرئيسية</div>
+      <a class="side-link" href="upload.html">▦ نظرة عامة</a>
+      <a class="side-link active" href="users.html">👥 المستخدمون</a>
+      <a class="side-link" href="index.html">↗ معاينة المنصة</a>
+      <div class="sidebar-bottom">صفحة محمية بكلمة سر<br><small>البيانات من متصفح الجهاز الحالي فقط</small></div>
+    </aside>
+    <main class="admin-main">
+      <header class="admin-top">
+        <div>
+          <span class="crumb">لوحة التحكم / <b>المستخدمون</b></span>
+          <h1>المستخدمون المسجلون</h1>
+        </div>
+        <div class="admin-user"><span class="admin-avatar">م</span><div><b>مدير المنصة</b><small>وضع محلي</small></div></div>
+      </header>
+
+      <div class="metrics">
+        <div class="metric"><small>إجمالي المستخدمين</small><strong id="totalUsers">0</strong></div>
+        <div class="metric"><small>مسجلين برقم تليفون الطالب</small><strong id="withStudentPhone">0</strong></div>
+        <div class="metric"><small>مسجلين برقم ولي الأمر</small><strong id="withGuardianPhone">0</strong></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>بيانات المستخدمين الجدد</h2>
+          <div class="users-tools">
+            <input type="search" id="usersSearch" placeholder="ابحث بالاسم أو الإيميل أو التليفون...">
+            <button class="admin-btn light" id="exportBtn" type="button">تصدير CSV</button>
+          </div>
+        </div>
+        <div id="usersWrap">
+          <table class="data-table users-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>الاسم</th>
+                <th>البريد الإلكتروني</th>
+                <th>المرحلة الدراسية</th>
+                <th>تليفون الطالب</th>
+                <th>تليفون ولي الأمر</th>
+                <th>تاريخ التسجيل</th>
+                <th>إجراءات</th>
+              </tr>
+            </thead>
+            <tbody id="usersBody"></tbody>
+          </table>
+          <div class="empty-state" id="usersEmpty" style="display:none">لا يوجد مستخدمون مسجلون بعد. ستظهر بيانات المستخدمين الجدد هنا فور إنشائهم حساباً من الصفحة الرئيسية.</div>
+        </div>
+      </div>
+      <p class="muted" style="font-size:10px">ملحوظة: تُحفظ الحسابات محلياً في متصفح هذا الجهاز فقط (نفس نظام المنصة الحالي). تظهر هنا حسابات هذا المتصفح، وليست قاعدة بيانات مركزية لكل الأجهزة.</p>
+    </main>
+  </div>
+
+  <div class="admin-gate" id="adminGate" style="display:none">
+    <form class="admin-gate-box" id="adminGateForm">
+      <img src="platform-logo.webp" alt="">
+      <h2>منطقة الإدارة محمية</h2>
+      <p>أدخل كلمة السر للمتابعة إلى صفحة المستخدمين</p>
+      <label>كلمة السر<input type="password" id="adminGateInput" autocomplete="current-password" placeholder="••••••••••"></label>
+      <div class="admin-gate-error" id="adminGateError"></div>
+      <button type="submit">دخول</button>
+      <a href="index.html">العودة إلى المنصة ←</a>
+    </form>
+  </div>
+
+  <div class="admin-toast" id="adminToast"></div>
+  <script src="storage.js"></script>
+  <script src="admin-gate.js"></script>
+  <script src="users.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+.users-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.users-tools input{border:1px solid #dfe5ee;border-radius:10px;padding:10px 13px;font:11px Cairo;outline:none;min-width:240px;background:#fff}
+.users-tools input:focus{border-color:#7c3aed;box-shadow:0 0 0 3px rgba(124,58,237,.14)}
+.users-table td a{color:#0d9488;font-weight:700;text-decoration:none}
+.users-table td a:hover{text-decoration:underline}
+#usersWrap{overflow-x:auto}
